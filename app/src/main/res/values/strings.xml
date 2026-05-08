@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Localisation</string>
+    <string name="title_activity_maps">Maps</string>
+    <string name="provider_enabled">The provider %s is now enabled</string>
+    <string name="provider_disabled">The provider %s is now disabled</string>
+    <string name="new_location">Lat=%1$.4f Lon=%2$.4f Alt=%3$.1f Précision=%4$.1f m</string>
+</resources>
